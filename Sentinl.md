@@ -2,14 +2,14 @@ This page describes how to add [Sentinl](https://github.com/sirensolutions/senti
 
 ### Install plugin
 
-Add following line to Kibana Dockerfile.
+Add the following line to Kibana Dockerfile.
 
 ```
 RUN kibana-plugin install https://github.com/sirensolutions/sentinl/releases/download/tag-{release}/sentinl-{release}.zip
 ```
 [Sentinl releases table](https://github.com/sirensolutions/sentinl/releases)
 
-### Sentinl with SerachGuard
+### Sentinl with SearchGuard
 
 If you want to use docker-elk with Sentinl and SearchGuard, an extra [security configuration](https://docs.search-guard.com/latest/search-guard-sentinl) is required.
 
