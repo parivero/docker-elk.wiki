@@ -1,5 +1,3 @@
-# Sentinl
-
 This page describes how to add [Sentinl](https://github.com/sirensolutions/sentinl) plugin to docker-elk.
 
 ### Install plugin
